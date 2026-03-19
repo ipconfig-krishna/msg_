@@ -1,8 +1,4 @@
-#happy-birthday-website
-very cute happy birthday wishes website, with a puzzle and funny bday messages.
-made with typescript and tailwind + css
-feel free to use it
-had dark mode feature too 
-feel free to use it on any device
+https://moonlit-syrniki-0e3c76.netlify.app/
+https://monumental-pixie-8c7160.netlify.app/
 
-link - https://remarkable-nasturtium-ec9aeb.netlify.app/
+From the moment our story began on 04.09.2025, my world quietly shifted into something softer, brighter, and infinitely more meaningful because of you. You are not just someone I love, you are my home in every sense. You are my wife, my comfort like a mother, my strength like a father, my heartbeat like the love of my life. You are everything I never knew I needed, yet now cannot imagine living without. Today, I wish I could be right there beside you, holding your hand, seeing that beautiful smile up close. But even in this distance, my love for you doesn’t shrink—it grows, louder than silence, stronger than time. Just four more days… and I’ll be back to you, not just for a moment, but for a lifetime. After 25.03.2026, it’s you and me always, endlessly, forever. You are the most beautiful soul I’ve ever known, inside and out. My world begins with you and ends with you. Every dream I have carries your name. I love you more than anything in this universe. Happy birthday to the most beautiful thing that god gave me. Happy birthday to the person who I love the most. Happy birthday to my Thangoo. Happy birthday to my Riya.......
