@@ -1,10 +1,10 @@
 
 /* ---- BDAY INTRO MESSAGES ---- */
 export const INTRO_MESSAGES = {
-  title: 'Is it your birthday today??',
-  subtitle: 'Something magical is about to happen... ✨',
+  title: 'It is your birthday today !!',
+  subtitle: 'My Riya is 18 nowwww... ',
   description1: 'But first we need to fix your heart 💕',
-  description2: 'Because it deals with so much and needs love ',
+  description2: 'Because it deals with so much and misses me. ',
   button: 'Let\'s Begin! <3',
 };
 
@@ -23,15 +23,15 @@ export const SUCCESS_MESSAGES = {
 
 /* ---- WISH MESSAGES ---- */
 export const WISH_MESSAGES = [
-  "One year older, ten times hotter.. ",
-  "May all your delulu come trululu.. ",
-  "Have a purrfect ♪(^∇^*) birthday.. ",
-  "A million extra wishes to you!.. ",
-  "You are a limited edition with unlimited potential.. ",
-  "You are flippin' awesome.. ",
-  "Wishing you a rizzful year ahead.. ",
-  "Roses are red, skies are blue.. I just wanna say Happy Birthday to you <3...",
-  "Hope your birthday lights up with dreams and stars...",
+  "One year older, a 100000000000 times hotter.. ",
+  "May all your wishes come true thangoo ",
+  "From the moment our story began on 04.09.2025, my world became softer, brighter, and more meaningful because of you.",
+  "You are not just someone I love, you are my home!.. ",
+  "You are everything I never knew I needed, and now I can’t imagine life without you. ",
+  "Even in this distance, my love for you only grows stronger, louder than silence and deeper than time... ",
+  "Just four more days… and I’ll be back to you, and be with you forever... ",
+  "My world begins with you and ends with you, and every dream I have carries your name <3...",
+  "Once again happy birthday to my Thangoo, my Riya the most beautiful soul I’ve ever known....",
 ];
 // Deprecated: do not export a component from data file. Keep data exports only.
 
